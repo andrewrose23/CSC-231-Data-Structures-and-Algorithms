@@ -1,8 +1,16 @@
 # CSC 231: Data Structures and Algorithms
 
-Python coursework archive for CSC 231, organized from basic file processing through custom data structures.
+Python coursework portfolio from CSC 231, focused on object-oriented programming, custom data structures, algorithmic problem solving, and search/sort implementations.
 
-## Difficulty Order
+## Skills Demonstrated
+
+- Object-oriented programming with custom classes and operator overloads
+- Stack, queue, deque, linked list, doubly linked list, dynamic array, set, hash map, and tree map implementations
+- Sequential search, binary search, and comparison-based sorting algorithms
+- Runtime-focused data structure design and queue simulation
+- File-driven data processing and lookup benchmarks
+
+## Project Organization
 
 - `01-file-statistics`: file reading and summary statistics
 - `02-object-oriented-programming`: custom classes, operator overloads, and driver programs
@@ -15,13 +23,3 @@ Python coursework archive for CSC 231, organized from basic file processing thro
 - `09-hash-map-bird-frequency-project`: hash map with bird-frequency file processing
 - `10-binary-search-tree-map`: binary search tree map and login lookup benchmark
 - `11-practicum-data-structures`: dynamic array and set ADT practicum work
-
-## Notes
-
-- Original files in `Documents` and `Downloads` were left untouched.
-- Repository copies were renamed with descriptive filenames and ordered for easier review.
-- Instructor test-suite files and test-runner imports were removed from the public archive.
-- Multiple non-identical attempts were preserved where they show meaningful progression.
-- Incomplete scaffolding that failed compilation or depended only on removed test suites was left out of the public copy.
-- Exact duplicate standalone copies were not copied twice.
-- Non-Python files were left out.
